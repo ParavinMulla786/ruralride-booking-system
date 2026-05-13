@@ -1,0 +1,16 @@
+import{c as i,j as e,m as c,A as b}from"./index-0A6KTJEF.js";/**
+ * @license lucide-react v0.445.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const y=i("LogOut",[["path",{d:"M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4",key:"1uf3rs"}],["polyline",{points:"16 17 21 12 16 7",key:"1gabdz"}],["line",{x1:"21",x2:"9",y1:"12",y2:"12",key:"1uyos4"}]]);/**
+ * @license lucide-react v0.445.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const g=i("ShieldCheck",[["path",{d:"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z",key:"oel41y"}],["path",{d:"m9 12 2 2 4-4",key:"dzmm74"}]]);/**
+ * @license lucide-react v0.445.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const f=i("X",[["path",{d:"M18 6 6 18",key:"1bl5f8"}],["path",{d:"m6 6 12 12",key:"d8bk6v"}]]);function u({items:o,active:r,onSelect:h,user:t,logout:n,open:m,onClose:a,dark:l=!1}){var d;const x=e.jsxs(c.aside,{initial:{x:-280,opacity:0},animate:{x:0,opacity:1},exit:{x:-280,opacity:0},transition:{type:"spring",stiffness:280,damping:28},className:`h-full w-72 overflow-y-auto border-r p-4 shadow-xl xl:sticky xl:top-20 xl:h-[calc(100vh-96px)] xl:w-auto xl:rounded-xl xl:border xl:shadow-sm ${l?"border-slate-800 bg-slate-900 text-slate-100":"border-slate-200 bg-white text-slate-800"}`,children:[e.jsxs("div",{className:"mb-5 flex items-center justify-between border-b border-slate-200/50 pb-4",children:[e.jsxs("div",{className:"flex items-center gap-3",children:[e.jsx("span",{className:"grid h-11 w-11 place-items-center rounded-xl bg-brand-700 font-bold text-white",children:((d=t==null?void 0:t.name)==null?void 0:d[0])||"R"}),e.jsxs("div",{children:[e.jsx("p",{className:"font-bold",children:(t==null?void 0:t.name)||"Rural Ride"}),e.jsx("p",{className:`text-xs ${l?"text-slate-400":"text-slate-500"}`,children:"Online - synced"})]})]}),e.jsx("button",{className:"xl:hidden",onClick:a,title:"Close sidebar",children:e.jsx(f,{size:20})})]}),e.jsxs("nav",{className:"space-y-1",children:[o.map(({label:s,icon:p})=>e.jsxs("button",{className:`flex w-full items-center gap-3 rounded-xl px-3 py-3 text-left text-sm font-semibold transition hover:translate-x-1 ${r===s?"bg-brand-50 text-brand-900":l?"text-slate-300 hover:bg-slate-800":"text-slate-600 hover:bg-slate-50"}`,onClick:()=>{h(s),a==null||a()},children:[e.jsx(p,{size:18})," ",s]},s)),n?e.jsxs("button",{className:`flex w-full items-center gap-3 rounded-xl px-3 py-3 text-left text-sm font-semibold ${l?"text-slate-300 hover:bg-slate-800":"text-slate-600 hover:bg-slate-50"}`,onClick:n,children:[e.jsx(y,{size:18})," Logout"]}):null]})]});return e.jsxs(e.Fragment,{children:[e.jsx("div",{className:"hidden xl:block",children:x}),e.jsx(b,{children:m?e.jsx(c.div,{className:"fixed inset-0 z-[850] bg-slate-950/50 xl:hidden",initial:{opacity:0},animate:{opacity:1},exit:{opacity:0},onClick:a,children:e.jsx("div",{onClick:s=>s.stopPropagation(),children:x})}):null})]})}export{u as D,g as S};
